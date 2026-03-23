@@ -1,0 +1,16 @@
+{
+  "name": "tp222-backend",
+  "version": "1.0.0",
+  "description": "Backend CRUD bloks with Swagger documentation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "sqlite3": "^5.1.6",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^4.6.3"
+  }
+}
